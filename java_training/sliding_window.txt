@@ -1,0 +1,19 @@
+SLIDING WINDOW — CONCEPT NOTE
+
+The current Java file is empty, so it does not yet contain a specific problem or implemented approach. This note explains the general technique.
+
+Sliding window processes a contiguous part of an array or string while reusing work from the previous window.
+
+Fixed-size example:
+Array [2, 4, 6, 8, 10], window size 3.
+Window [2,4,6] has sum 12.
+Slide one position: remove 2 and add 8. New window [4,6,8] has sum 18.
+Slide again: remove 4 and add 10. New window [6,8,10] has sum 24.
+
+Formula: newSum = oldSum - outgoingElement + incomingElement.
+
+Variable-size window:
+Use left and right pointers. Expand right to include elements, and move left to shrink the window according to the problem condition.
+
+Often O(n) time because each pointer moves forward at most n times.
+Remember: sliding window is for contiguous subarrays/substrings. This is a concept explanation, not a description of a completed solution.
