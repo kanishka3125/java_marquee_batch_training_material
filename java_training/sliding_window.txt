@@ -17,3 +17,6 @@ Use left and right pointers. Expand right to include elements, and move left to 
 
 Often O(n) time because each pointer moves forward at most n times.
 Remember: sliding window is for contiguous subarrays/substrings. This is a concept explanation, not a description of a completed solution.
+
+VISUAL DIAGRAM
+Open the image: sliding_window_diagram.svg
