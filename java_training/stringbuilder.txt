@@ -13,3 +13,6 @@ StringBuilder is mutable, meaning the same object is modified rather than creati
 
 Complexity: append is amortized O(1); delete/replace may take O(n).
 Remember: use StringBuilder when repeatedly building or modifying text.
+
+VISUAL DIAGRAM
+Open the image: stringbuilder_diagram.svg
