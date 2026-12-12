@@ -1,0 +1,40 @@
+BINARY SEARCH — FINDING A VALUE IN A SORTED ARRAY
+
+What the code is trying to do
+Find the target value in a sorted array by repeatedly reducing the search range to half.
+
+Approach used: iterative binary search
+1. left points to the first possible index.
+2. right points to the last possible index.
+3. Find the middle index.
+4. If the middle value equals target, report the index.
+5. If the middle value is smaller, discard the left half by moving left to mid + 1.
+6. Otherwise, discard the right half by moving right to mid - 1.
+7. Continue while left <= right.
+
+Dry run
+arr = [10, 20, 30, 40, 50, 60, 70], target = 30
+Initially left = 0, right = 6.
+Correct mid = 0 + (6 - 0) / 2 = 3; arr[3] = 40.
+40 is greater than 30, so right = 2.
+Now mid = 0 + (2 - 0) / 2 = 1; arr[1] = 20.
+20 is smaller than 30, so left = 2.
+Now mid = 2; arr[2] = 30. Found at index 2.
+
+IMPORTANT: bugs in the current code
+- The midpoint is written as left + (right - left). It must be left + (right - left) / 2. Without division by 2, the index can go out of range.
+- When the target is found, print the index and use break or return. Otherwise the loop can repeat forever.
+- The final println("Found: ") runs regardless of whether the value was found and does not report the result correctly.
+- A sorted array is required.
+
+Correct core line
+int mid = left + (right - left) / 2;
+
+Complexity
+Time: O(log n).
+Space: O(1).
+
+Remember
+Target greater than middle -> move left rightward.
+Target smaller than middle -> move right leftward.
+Binary search only works when the search order is sorted.
