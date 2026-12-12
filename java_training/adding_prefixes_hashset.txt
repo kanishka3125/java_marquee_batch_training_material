@@ -1,0 +1,35 @@
+ADDING PREFIX SUMS TO A HASHSET
+
+What the code does
+It calculates the running sum from the beginning of the array and stores every running sum in a HashSet.
+
+Approach used
+1. Start sum at 0.
+2. Create an empty HashSet<Integer>.
+3. Visit every array element.
+4. Add the current element to sum.
+5. Insert that running sum into the set.
+
+Dry run
+Array: [2, 4, 6, 8, 10]
+
+Element read | Running sum | Set
+2 | 2 | [2]
+4 | 6 | [2, 6]
+6 | 12 | [2, 6, 12]
+8 | 20 | [2, 6, 12, 20]
+10 | 30 | [2, 6, 12, 20, 30]
+
+Key lines
+sum += num;       // update the prefix sum
+prefixSet.add(sum); // store this prefix sum
+
+Why HashSet?
+A HashSet stores unique values and supports fast average-case lookup. It does not guarantee sorted order, so the printed order is not something to depend on.
+
+Complexity
+Time: O(n) expected.
+Space: O(n) in the worst case.
+
+Remember
+A prefix sum at index i means the sum of all elements from index 0 through i. A set of prefix sums can help answer some subarray-sum and repeated-prefix questions.
