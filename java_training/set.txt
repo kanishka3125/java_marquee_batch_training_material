@@ -18,3 +18,6 @@ contains() checks membership.
 
 Average complexity for HashSet add/contains: O(1).
 Remember: creating a list does not automatically insert its elements into a separate set.
+
+VISUAL DIAGRAM
+Open the image: set_diagram.svg
