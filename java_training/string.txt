@@ -1,0 +1,20 @@
+HASHSET BASICS (DESPITE THE FILE NAME)
+
+The code does not manipulate Java String values. It demonstrates HashSet<Integer>.
+
+Approach:
+1. Create an empty HashSet.
+2. Add 1, 2, and 3.
+3. Print size() and the elements.
+
+Expected size: 3.
+The printed element order is not guaranteed because HashSet is unordered.
+
+Useful methods:
+add(value): insert.
+size(): count unique values.
+contains(value): test membership.
+remove(value): delete a value.
+
+Average add/contains complexity: O(1).
+Remember: Java String operations and HashSet operations are different topics. The filename is string.java, but the code is a HashSet example.
