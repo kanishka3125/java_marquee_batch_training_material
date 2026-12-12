@@ -1,0 +1,23 @@
+RUNNING SUM / PREFIX SUM
+
+Purpose: add each array element to a running total and print the updated total after each step.
+
+Approach:
+1. Initialize sum = 0.
+2. Read each number using the enhanced for loop.
+3. Add it to sum.
+4. Print the updated sum.
+
+Dry run for [2, 4, 6, 8, 10]:
+After 2 -> 2
+After 4 -> 6
+After 6 -> 12
+After 8 -> 20
+After 10 -> 30
+
+Output: 2 6 12 20 30
+
+The variable sum is not reset in the loop, so it keeps accumulating. These outputs are prefix sums, not the original values.
+
+Complexity: O(n) time, O(1) extra space.
+Remember: for (int num : arr) is an enhanced for loop that gives each value directly.
