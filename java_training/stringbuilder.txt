@@ -1,0 +1,15 @@
+STRINGBUILDER — EDITING TEXT
+
+Purpose: modify the text "SRM Chennai" using StringBuilder.
+
+Operations in the code:
+1. delete(3, 11): remove characters from index 3 up to, but not including, 11. Result: "SRM".
+2. append(" University"): add text at the end. Result: "SRM University".
+3. replace(4, 14, "Chennai"): replace that range with "Chennai". Result: "SRM Chennai".
+4. setCharAt(0, 's'): change the character at index 0. Result: "sRM Chennai".
+
+Important: range methods use an exclusive end index.
+StringBuilder is mutable, meaning the same object is modified rather than creating a new String for each change.
+
+Complexity: append is amortized O(1); delete/replace may take O(n).
+Remember: use StringBuilder when repeatedly building or modifying text.
