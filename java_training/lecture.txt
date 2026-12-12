@@ -1,0 +1,33 @@
+JAVA METHODS AND OBJECT CREATION — SIMPLE CALCULATOR
+
+What the code demonstrates
+It defines four methods for addition, subtraction, multiplication, and division. The main method creates an object and calls each method.
+
+Approach used
+1. Define methods add(), subtract(), multiply(), and division().
+2. Each method receives two integer parameters.
+3. Perform the required operation.
+4. Print the result.
+5. In main(), create an object: lecture calc = new lecture();
+6. Call methods using calc.methodName(arguments).
+
+Example
+calc.add(20, 5) prints Addition: 25.
+calc.subtract(20, 5) prints Subtraction: 15.
+
+Important concepts
+- A method is a reusable block of code.
+- Parameters are the inputs received by a method.
+- An object is created with new.
+- The dot operator calls an object's method.
+
+Correction to division
+float div = a / b performs integer division first because both a and b are int. For decimal division, write:
+float div = (float) a / b;
+Also check that b is not zero.
+
+Complexity
+Each arithmetic method takes O(1) time and O(1) extra space.
+
+Remember
+When a method is non-static, call it using an object. When both operands are integers, Java performs integer division unless one operand is converted to float or double.
