@@ -36,3 +36,7 @@ Important corrections in the current file
 
 Remember
 HashMap is useful when a question asks for frequency/count, quick lookup, or storing a relationship between two values.
+
+VISUAL DIAGRAM
+Open the image: HashMap_diagram.svg
+
