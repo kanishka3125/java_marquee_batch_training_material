@@ -21,3 +21,6 @@ The inner loop uses k < j, so it never prints the element at index j. It also pr
 
 Complexity: O(n^2) start/end pairs, and O(n^3) total work when printing every element of every subarray.
 Remember: subarray means contiguous; subsequence may skip elements.
+
+VISUAL DIAGRAM
+Open the image: subarray_diagram.svg
