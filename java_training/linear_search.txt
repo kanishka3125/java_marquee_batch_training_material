@@ -1,0 +1,32 @@
+LINEAR SEARCH — CHECKING ELEMENTS ONE BY ONE
+
+What the code does
+It searches for target in an array by checking every element from left to right.
+
+Approach used
+1. Set index = -1 to mean “not found yet”.
+2. Start a loop at index 0.
+3. Compare arr[i] with target.
+4. If equal, save i in index and stop the loop using break.
+5. After the loop, print “Not found” if index is still -1; otherwise print the index.
+
+Dry run
+arr = [10, 20, 30, 40, 50], target = 40
+
+i = 0 -> 10 is not 40
+i = 1 -> 20 is not 40
+i = 2 -> 30 is not 40
+i = 3 -> 40 matches. Save index = 3 and stop.
+
+Output: Found at index: 3
+
+Why initialize index to -1?
+Valid array indices begin at 0. Therefore -1 is a convenient special value meaning no match has been found.
+
+Complexity
+Best case: O(1), if the first element matches.
+Worst case: O(n), if the target is last or absent.
+Space: O(1).
+
+Remember
+Linear search works on sorted and unsorted arrays. Use it when the collection is small or not sorted.
