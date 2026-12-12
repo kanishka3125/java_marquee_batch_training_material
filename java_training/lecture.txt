@@ -31,3 +31,6 @@ Each arithmetic method takes O(1) time and O(1) extra space.
 
 Remember
 When a method is non-static, call it using an object. When both operands are integers, Java performs integer division unless one operand is converted to float or double.
+
+VISUAL DIAGRAM
+Open the image: lecture_diagram.svg
