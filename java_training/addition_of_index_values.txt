@@ -27,3 +27,7 @@ Space: O(1).
 
 Remember
 Java arrays use zero-based indexing. Always check whether a range's ending index is inclusive or exclusive. This code uses an exclusive end.
+
+VISUAL DIAGRAM
+Open the image: addition_of_index_values_diagram.svg
+
