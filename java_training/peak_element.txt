@@ -1,0 +1,12 @@
+PEAK ELEMENT — COMPARE WITH NEIGHBOURS
+
+Purpose: print an element greater than both its immediate neighbours.
+Approach: scan from index 1; compare arr[i] > arr[i-1] and arr[i] > arr[i+1].
+
+Example: [10, 20, 30, 60, 50, 40]. At index 3, 60 is greater than 30 and 50, so 60 is a peak.
+
+BUG IN CURRENT CODE:
+The loop uses i < arr.length, so at the final index arr[i+1] goes out of bounds. Use i < arr.length - 1 for interior elements, and handle endpoints separately if they count as peaks.
+
+Complexity: O(n) time, O(1) extra space.
+Remember: a peak is greater than its neighbours; it need not be the maximum of the entire array.
