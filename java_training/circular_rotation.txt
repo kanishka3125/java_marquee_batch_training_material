@@ -1,0 +1,35 @@
+RIGHT CIRCULAR ROTATION OF AN ARRAY
+
+What the code does
+It rotates the array to the right by one position, repeats this operation n times, and prints the array after each rotation.
+
+Approach used
+For each rotation:
+1. Save the last element in last.
+2. Shift every other element one position to the right, starting from the end.
+3. Put the saved last element at index 0.
+4. Decrease n and repeat.
+
+Dry run
+Starting array: [10, 20, 30, 40, 50]
+
+After 1 right rotation:
+[50, 10, 20, 30, 40]
+
+After 2 right rotations:
+[40, 50, 10, 20, 30]
+
+Why does the loop move backwards?
+If we shifted from left to right, we would overwrite values before moving them. Starting at the last index preserves the values that still need to be copied.
+
+Important lines
+int last = arr[arr.length - 1]; // save last value
+arr[i] = arr[i - 1];           // shift right
+arr[0] = last;                 // place saved value first
+
+Complexity
+For one rotation: O(n) time, O(1) extra space.
+For n rotations: O(n * rotations) time. Here the variable n is the number of rotations, so the time is O(arrayLength * rotations).
+
+Remember
+This code performs one-by-one rotations. For a very large number of rotations, reduce rotations using k % array.length and consider the reversal method for O(n) time.
