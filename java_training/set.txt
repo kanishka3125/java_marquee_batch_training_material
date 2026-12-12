@@ -1,0 +1,20 @@
+HASHSET — MEMBERSHIP CHECK WITH contains()
+
+Purpose: the code appears intended to create a set of numbers and check whether 875 is present.
+
+Important bug:
+Arrays.asList(101, 204, 320, 450, 875); creates a list, but the returned list is ignored. It does not populate the HashSet. The set remains empty, so contains(875) returns false.
+
+To add the values, use:
+set.addAll(Arrays.asList(101, 204, 320, 450, 875));
+
+Then set.contains(875) returns true.
+
+Concepts:
+Set stores unique values.
+add() inserts a value.
+addAll() inserts all values from a collection.
+contains() checks membership.
+
+Average complexity for HashSet add/contains: O(1).
+Remember: creating a list does not automatically insert its elements into a separate set.
