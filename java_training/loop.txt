@@ -12,3 +12,6 @@ The last valid index is n - 1. The condition i < n prevents accessing index n.
 
 Complexity: O(n) time, O(1) extra space.
 Remember: array indices start at 0.
+
+VISUAL DIAGRAM
+Open the image: loop_diagram.svg
