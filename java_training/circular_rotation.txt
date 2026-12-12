@@ -33,3 +33,6 @@ For n rotations: O(n * rotations) time. Here the variable n is the number of rot
 
 Remember
 This code performs one-by-one rotations. For a very large number of rotations, reduce rotations using k % array.length and consider the reversal method for O(n) time.
+
+VISUAL DIAGRAM
+Open the image: circular_rotation_diagram.svg
