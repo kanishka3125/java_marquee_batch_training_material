@@ -1,0 +1,18 @@
+PIVOT INDEX — EQUAL LEFT AND RIGHT SUMS
+
+Purpose: find an index where the sum on the left equals the sum on the right. The pivot element is excluded from both sums.
+
+Approach:
+1. Calculate total sum of the array.
+2. Start leftsum = 0.
+3. At each index, calculate rightsum = total - leftsum - arr[i].
+4. If leftsum == rightsum, this index is the pivot.
+5. Otherwise add arr[i] to leftsum and continue.
+
+Example: [1, 7, 3, 6, 5, 6], total = 28.
+At index 3: left sum = 1+7+3 = 11; right sum = 5+6 = 11. Pivot index = 3.
+
+Why the formula works: total = left + current + right. Rearranging gives right = total - left - current.
+
+Complexity: O(n) time, O(1) extra space.
+Remember: use the total sum to avoid recalculating the right side on every iteration.
