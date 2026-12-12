@@ -1,0 +1,20 @@
+PRIORITY QUEUE — MIN-HEAP BY DEFAULT
+
+Purpose: demonstrate add(), peek(), poll(), and remove().
+Java's PriorityQueue<Integer> is a min-heap by default, so the smallest element is at the head.
+
+Dry run:
+Add 30, 10, 20.
+peek() returns 10 without removing it.
+poll() returns and removes 10.
+remove(30) removes the value 30.
+peek() now returns 20.
+
+Methods:
+add(x): insert.
+peek(): view head.
+poll(): remove and return head.
+remove(x): remove a matching value.
+
+Complexity: peek O(1), add/poll O(log n), remove(value) O(n) generally.
+Remember: for a max-heap, create it with new PriorityQueue<>(Collections.reverseOrder()).
