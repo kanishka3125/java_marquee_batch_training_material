@@ -1,0 +1,23 @@
+GENERATING SUBARRAYS WITH NESTED LOOPS
+
+Purpose: generate continuous portions of an array.
+A subarray must contain consecutive elements.
+
+Intended roles:
+i chooses the starting index.
+j chooses the ending index.
+k prints each element between i and j.
+
+Example for [100, 200, 300], the non-empty subarrays are:
+[100]
+[100, 200]
+[100, 200, 300]
+[200]
+[200, 300]
+[300]
+
+BUG IN CURRENT CODE:
+The inner loop uses k < j, so it never prints the element at index j. It also prints an empty line for single-element ranges. For an inclusive end index, use k <= j.
+
+Complexity: O(n^2) start/end pairs, and O(n^3) total work when printing every element of every subarray.
+Remember: subarray means contiguous; subsequence may skip elements.
