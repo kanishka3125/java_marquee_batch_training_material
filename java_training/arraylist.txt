@@ -1,0 +1,32 @@
+ARRAYLIST — STORING A RESIZABLE LIST
+
+What the code does
+It creates an ArrayList of Integer values, inserts five sales values, and prints the list.
+
+Approach used
+1. Import java.util.ArrayList.
+2. Create ArrayList<Integer> sales.
+3. Use add() to insert values.
+4. Print the list.
+
+Example
+sales.add(100);
+sales.add(200);
+sales.add(300);
+
+The list becomes [100, 200, 300].
+
+Important concepts
+- ArrayList is a resizable array.
+- Integer is used because Java generics work with reference types, not primitive int.
+- add(value) inserts an item at the end.
+- get(index) reads an item.
+- size() returns the number of elements.
+
+Complexity
+Appending with add() is O(1) amortized.
+Access by index with get() is O(1).
+Searching by value is O(n).
+
+Remember
+Use ArrayList when you need an ordered collection whose size can grow or shrink. ArrayList allows duplicate values.
