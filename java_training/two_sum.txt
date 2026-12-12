@@ -1,0 +1,22 @@
+TWO SUM IN A SORTED ARRAY — OPPOSITE-DIRECTION TWO POINTERS
+
+Purpose: find two values whose sum equals target. This array is sorted.
+
+Approach:
+1. left starts at index 0; right starts at the last index.
+2. Calculate arr[left] + arr[right].
+3. If equal to target, print the pair.
+4. If the sum is too small, increment left to increase the sum.
+5. If the sum is too large, decrement right to decrease the sum.
+6. Continue while left < right.
+
+Dry run: arr = [2, 4, 6, 8, 10], target = 16.
+2+10=12, too small -> left++.
+4+10=14, too small -> left++.
+6+10=16, match. Output: 6 10.
+
+Why it works: the array is sorted, so moving left forward increases its value and moving right backward decreases its value.
+
+Complexity: O(n) time, O(1) extra space.
+Remember: sum too small -> left++; sum too large -> right--.
+This exact approach requires sorted input. For unsorted arrays, a HashMap approach is common.
