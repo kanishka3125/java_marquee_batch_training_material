@@ -1,0 +1,16 @@
+PREFIX SUM AND SUFFIX SUM ARRAYS
+
+Purpose: build two arrays containing cumulative sums.
+- prefix[i] = sum from index 0 through i.
+- suffix[i] = sum from index i through the final index.
+
+Approach:
+Suffix: initialize suffix[n-1] with the last element, then move backwards: suffix[i] = suffix[i+1] + sales[i].
+Prefix: initialize prefix[0] with the first element, then move forwards: prefix[i] = prefix[i-1] + sales[i].
+
+Example sales = [100, 200, 300, 400, 500].
+prefix = [100, 300, 600, 1000, 1500]
+suffix = [1500, 1400, 1200, 900, 500]
+
+Complexity: O(n) time; O(n) extra space for each helper array.
+Remember: prefix goes left-to-right; suffix goes right-to-left.
