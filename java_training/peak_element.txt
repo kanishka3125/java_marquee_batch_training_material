@@ -10,3 +10,6 @@ The loop uses i < arr.length, so at the final index arr[i+1] goes out of bounds.
 
 Complexity: O(n) time, O(1) extra space.
 Remember: a peak is greater than its neighbours; it need not be the maximum of the entire array.
+
+VISUAL DIAGRAM
+Open the image: peak_element_diagram.svg
