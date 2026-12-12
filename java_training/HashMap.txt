@@ -1,0 +1,38 @@
+HASHMAP — COUNTING FREQUENCIES
+
+What this code is trying to do
+The goal is to count how many times each number appears in an array. A HashMap stores data as key-value pairs:
+- key = the number
+- value = how many times it has appeared
+
+Approach used
+1. Create a HashMap<Integer, Integer>.
+2. Visit each number in the array.
+3. Read its current count using getOrDefault(num, 0).
+4. Add 1 and store the updated count using put().
+
+Example
+nums = [2, 3, 2, 5, 3, 2]
+
+After processing:
+2 -> 3
+3 -> 2
+5 -> 1
+
+Important line
+map.put(num, map.getOrDefault(num, 0) + 1);
+If num is not present, getOrDefault returns 0. Otherwise, it returns its existing count. Then we add 1.
+
+Complexity
+Expected time: O(n) for n numbers.
+Space: O(k), where k is the number of distinct values.
+
+Important corrections in the current file
+- Hashmap must be written as HashMap (Java is case-sensitive).
+- Import java.util.HashMap or java.util.*.
+- The class is also named HashMap, which clashes with the collection name. Rename the class, for example, HashMapDemo.
+- nums is not declared. Create an array such as int[] nums = {2, 3, 2, 5, 3, 2}.
+- Close the missing braces.
+
+Remember
+HashMap is useful when a question asks for frequency/count, quick lookup, or storing a relationship between two values.
