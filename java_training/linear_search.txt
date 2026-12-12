@@ -30,3 +30,6 @@ Space: O(1).
 
 Remember
 Linear search works on sorted and unsorted arrays. Use it when the collection is small or not sorted.
+
+VISUAL DIAGRAM
+Open the image: linear_search_diagram.svg
