@@ -1,0 +1,29 @@
+SUM OF ARRAY ELEMENTS IN A SELECTED INDEX RANGE
+
+What the code does
+It adds array elements starting at index start and stops before index end.
+
+Approach used
+A for loop begins at start. It continues while i < end, adding sales[i] to sum.
+
+Dry run
+sales = [10, 20, 30, 40, 50]
+start = 1
+end = 4
+
+Index:  0   1   2   3   4
+Value: 10  20  30  40  50
+             [20 + 30 + 40]
+
+sum = 20 + 30 + 40 = 90
+
+Important line
+for (int i = start; i < end; i++)
+The end index is exclusive. Index 4 is not included.
+
+Complexity
+Time: O(end - start).
+Space: O(1).
+
+Remember
+Java arrays use zero-based indexing. Always check whether a range's ending index is inclusive or exclusive. This code uses an exclusive end.
