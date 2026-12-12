@@ -20,3 +20,6 @@ Why it works: the array is sorted, so moving left forward increases its value an
 Complexity: O(n) time, O(1) extra space.
 Remember: sum too small -> left++; sum too large -> right--.
 This exact approach requires sorted input. For unsorted arrays, a HashMap approach is common.
+
+VISUAL DIAGRAM
+Open the image: two_sum_diagram.svg
