@@ -21,3 +21,6 @@ The variable sum is not reset in the loop, so it keeps accumulating. These outpu
 
 Complexity: O(n) time, O(1) extra space.
 Remember: for (int num : arr) is an enhanced for loop that gives each value directly.
+
+VISUAL DIAGRAM
+Open the image: sum_diagram.svg
