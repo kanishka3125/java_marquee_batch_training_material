@@ -1,0 +1,19 @@
+REMOVE DUPLICATES FROM A SORTED ARRAY — TWO POINTERS
+
+The file currently contains only the beginning of the solution; nums is not declared and the loop body is empty.
+
+Intended approach:
+- i tracks the position of the last unique value.
+- j scans from index 1 to the end.
+- If nums[j] differs from nums[i], increment i and copy nums[j] to nums[i].
+- The first i+1 positions then contain unique values.
+
+Example: [1, 1, 2, 2, 3]
+j=1: duplicate 1, skip.
+j=2: new value 2, move i and write 2.
+j=3: duplicate 2, skip.
+j=4: new value 3, move i and write 3.
+Unique prefix = [1, 2, 3], new length = 3.
+
+Complexity of intended method: O(n) time, O(1) extra space.
+Remember: this works because the array is sorted, so duplicates are adjacent.
