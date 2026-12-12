@@ -1,0 +1,14 @@
+ARRAY TRAVERSAL USING A FOR LOOP
+
+Purpose: print every element of the sales array.
+Approach:
+1. Store the array length in n.
+2. Start i at 0.
+3. Continue while i < n.
+4. Print sales[i], then increment i.
+
+Example: [100, 200, 300] prints 100, 200, 300.
+The last valid index is n - 1. The condition i < n prevents accessing index n.
+
+Complexity: O(n) time, O(1) extra space.
+Remember: array indices start at 0.
