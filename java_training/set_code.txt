@@ -15,3 +15,6 @@ Key line: set.add(num). HashSet automatically avoids duplicates.
 
 Complexity: O(n) expected time, O(k) space for k distinct values.
 Remember: HashSet does not guarantee the order in which elements are printed.
+
+VISUAL DIAGRAM
+Open the image: set_code_diagram.svg
