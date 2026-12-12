@@ -45,3 +45,16 @@ Each file is a standalone LeetCode-style submission. The header records the prob
 | 704 | Binary Search | Easy | [0704-binary-search.java](0704-binary-search.java) |
 | 724 | Find Pivot Index | Easy | [0724-find-pivot-index.java](0724-find-pivot-index.java) |
 | 1281 | Subtract the Product and Sum of Digits of an Integer | Easy | [1281-subtract-product-and-sum-of-digits.java](1281-subtract-product-and-sum-of-digits.java) |
+
+## Additional practice/reference problems
+
+These were also discussed or included in the user's searching/sorting practice roadmap. They are listed separately from the 35 Accepted Practice History entries above.
+
+| # | Problem | Difficulty | File |
+|---:|---|---|---|
+| 33 | Search in Rotated Sorted Array | Medium | [0033-search-in-rotated-sorted-array.java](0033-search-in-rotated-sorted-array.java) |
+| 34 | Find First and Last Position of Element in Sorted Array | Medium | [0034-find-first-and-last-position-of-element-in-sorted-array.java](0034-find-first-and-last-position-of-element-in-sorted-array.java) |
+| 2089 | Find Target Indices After Sorting Array | Easy | [2089-find-target-indices-after-sorting-array.java](2089-find-target-indices-after-sorting-array.java) |
+| 912 | Sort an Array | Medium | [0912-sort-an-array.java](0912-sort-an-array.java) |
+| 451 | Sort Characters By Frequency | Medium | [0451-sort-characters-by-frequency.java](0451-sort-characters-by-frequency.java) |
+| 1814 | Count Nice Pairs in an Array | Medium | [1814-count-nice-pairs-in-an-array.java](1814-count-nice-pairs-in-an-array.java) |
