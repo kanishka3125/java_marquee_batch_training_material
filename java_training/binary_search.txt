@@ -38,3 +38,7 @@ Remember
 Target greater than middle -> move left rightward.
 Target smaller than middle -> move right leftward.
 Binary search only works when the search order is sorted.
+
+VISUAL DIAGRAM
+Open the image: binary_search_diagram.svg
+
