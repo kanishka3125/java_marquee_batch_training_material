@@ -17,3 +17,6 @@ Unique prefix = [1, 2, 3], new length = 3.
 
 Complexity of intended method: O(n) time, O(1) extra space.
 Remember: this works because the array is sorted, so duplicates are adjacent.
+
+VISUAL DIAGRAM
+Open the image: remove_duplicates_diagram.svg
