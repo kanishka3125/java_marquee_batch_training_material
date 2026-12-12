@@ -16,3 +16,6 @@ Why the formula works: total = left + current + right. Rearranging gives right =
 
 Complexity: O(n) time, O(1) extra space.
 Remember: use the total sum to avoid recalculating the right side on every iteration.
+
+VISUAL DIAGRAM
+Open the image: pivot_problem_diagram.svg
