@@ -14,3 +14,6 @@ suffix = [1500, 1400, 1200, 900, 500]
 
 Complexity: O(n) time; O(n) extra space for each helper array.
 Remember: prefix goes left-to-right; suffix goes right-to-left.
+
+VISUAL DIAGRAM
+Open the image: prefix_sufix_diagram.svg
