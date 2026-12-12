@@ -30,3 +30,7 @@ Searching by value is O(n).
 
 Remember
 Use ArrayList when you need an ordered collection whose size can grow or shrink. ArrayList allows duplicate values.
+
+VISUAL DIAGRAM
+Open the image: arraylist_diagram.svg
+
