@@ -46,6 +46,20 @@ Each file is a standalone LeetCode-style submission. The header records the prob
 | 724 | Find Pivot Index | Easy | [0724-find-pivot-index.java](0724-find-pivot-index.java) |
 | 1281 | Subtract the Product and Sum of Digits of an Integer | Easy | [1281-subtract-product-and-sum-of-digits.java](1281-subtract-product-and-sum-of-digits.java) |
 
+## Newly added from the latest Accepted history
+
+| # | Problem | Difficulty | File |
+|---:|---|---|---|
+| 20 | Valid Parentheses | Easy | [0020-valid-parentheses.java](0020-valid-parentheses.java) |
+| 39 | Combination Sum | Medium | [0039-combination-sum.java](0039-combination-sum.java) |
+| 79 | Word Search | Medium | [0079-word-search.java](0079-word-search.java) |
+| 155 | Min Stack | Medium | [0155-min-stack.java](0155-min-stack.java) |
+| 239 | Sliding Window Maximum | Hard | [0239-sliding-window-maximum.java](0239-sliding-window-maximum.java) |
+| 496 | Next Greater Element I | Easy | [0496-next-greater-element-i.java](0496-next-greater-element-i.java) |
+| 739 | Daily Temperatures | Medium | [0739-daily-temperatures.java](0739-daily-temperatures.java) |
+| 901 | Online Stock Span | Medium | [0901-online-stock-span.java](0901-online-stock-span.java) |
+| 1991 | Find the Middle Index in Array | Easy | [1991-find-the-middle-index-in-array.java](1991-find-the-middle-index-in-array.java) |
+
 ## Additional practice/reference problems
 
 These were also discussed or included in the user's searching/sorting practice roadmap. They are listed separately from the 35 Accepted Practice History entries above.
